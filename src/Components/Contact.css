@@ -1,0 +1,175 @@
+/* General Section Styling */
+.contact {
+  padding: 80px 10%;
+  font-family: 'Inter', sans-serif; /* Or your preferred font */
+  color: #333;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color:  rgb(5, 5, 20);;
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: white;
+  
+}
+
+.contact-text {
+  text-align: center;
+  color: #666;
+  margin-bottom: 50px;
+  font-size: 1.1rem;
+  
+}
+
+/* Flex Container for Left and Right sides */
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE STYLING */
+.contact-left {
+  flex: 1;
+  color: white;
+}
+
+.contact-info {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.contact-details {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+  color: white;
+}
+
+/* Styling the colorful icon boxes */
+.contact-details img {
+  width: 24px;
+  height: 24px;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+/* Background colors for specific icons based on the image */
+.contact-details:nth-child(3) img { background-color: #eef2ff; } /* Email - Light Blue */
+.contact-details:nth-child(4) img { background-color: #f0fdf4; } /* Phone - Light Green */
+.contact-details:nth-child(5) img { background-color: #f5f3ff; } /* Location - Light Purple */
+
+.contact-details h3 {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 2px;
+  font-weight: 400;
+}
+
+.contact-details p {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Social Media Icons */
+.contact-left h4 {
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.contact-follow {
+  display: flex;
+  gap: 15px;
+}
+
+.contact-follow img {
+  width: 20px;
+  padding: 12px;
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-follow img:hover {
+  background-color: #e5e7eb;
+}
+
+/* RIGHT SIDE (FORM) STYLING */
+.contact-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.contact-right label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: white;
+}
+
+.contact-right input, 
+.contact-right textarea {
+  width: 100%;
+  padding: 15px;
+  background-color: #f9fafb;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.contact-right input:focus, 
+.contact-right textarea:focus {
+  border-color: #e5e7eb;
+  background-color: #fff;
+}
+
+.contact-right textarea {
+  height: 150px;
+  resize: none;
+
+}
+
+.error{
+  color:red;
+  font-size:14px;
+  margin-top:4px;
+}
+
+/* Submit Button */
+.contact-btn {
+  background-color: white;
+  color: black;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-btn:hover {
+  background-color: #1f2937;
+}
+
+/* Responsive adjustments */
+@media (max-width: 850px) {
+  .contact-content {
+    flex-direction: column;
+    gap: 50px;
+  }
+}
