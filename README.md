@@ -34,7 +34,7 @@ CSS Modules
 👉https://github.com/Faith-lang-bot/vite-react-portfolio
 
 ⚙️ Installation
-git clone https://github.com/your-username/personal-portfolio.git
+git clone https://github.com/Faith-lang-bot/vite-react-portfolio.git
 cd personal-portfolio
 npm install
 npm run dev
