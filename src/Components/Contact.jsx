@@ -28,8 +28,8 @@ function Contact() {
     setMessage(e.target.value)
   }
 
-  // when the user clicks the button, the form trries to reload the page but preventdefault() stops that
-  function handleSubmit(event){
+  // when the user clicks the button, the form tries to reload the page but preventdefault() stops that
+ async function handleSubmit(event){
     event.preventDefault();
  
 // creates a new object that will store validation errors
@@ -63,9 +63,39 @@ function Contact() {
   
       // Object.keys(newErrors) → returns keys in the object
       if(Object.keys(newErrors).length === 0){
+
+        // used for error handling when making API requests, if sth fails it goes to catch
+        try{
+          const response = await fetch("http://127.0.0.1/contact", {
+            // POST is used to send data to the server
+            method: "POST",
+            // this tells the server im sending a JSON data
+            headers:{
+              "content-Type":"application/json"
+            },
+            // JSON.stringify() converts javascript objects into JSON
+            body: JSON.stringify({
+              name,
+              email,
+              message
+            })
+          });
+
+// converts the server response from JSON into a javascript object
+          const data = await response.json();
+          // prints the backend response in the browser console
+          console.log("Server response:", data);
+
+          // sows a popup message to the user after the message is sent
+          alert("Message sent successfully!");
+
+// If something fails (server down, network error), it prints the error in the console.
+        }catch(error){
+          console.error("Error sending message:", error);
+        }
         // If there are no errors, the form is considered valid.
         // Log an object containing the name, email, and message values when the form is successfully submitted.
-        console.log("Form submitted:", {name, email, message});
+       
     }
 
     // clears the form after submission
