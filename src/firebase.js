@@ -4,7 +4,7 @@ import { getFirestore } from "firebase/firestore";
 
 // Your Firebase config
 const firebaseConfig = {
-  apiKey: "AIzaSyBChUdLfH7b4grf1UcVGP726NQUO4EYnao",
+  apiKey: "AIzaSyAASRbprVnYB0hjRRdLT1EzweOQ3Wvz1rw",
   authDomain: "portfolio-282a8.firebaseapp.com",
   projectId: "portfolio-282a8",
   storageBucket: "portfolio-282a8.appspot.com",
